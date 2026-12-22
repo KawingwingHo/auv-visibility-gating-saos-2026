@@ -106,3 +106,10 @@ The manuscript contextualises the new 704-episode sealed factorial study alongsi
 ## 5. Sealing Scope Clarification
 
 The protocol and source files were **prospectively specified and locally sealed** (via SHA-256 manifests recorded prior to formal GPU rollouts and verified post-run). A local seal documents internal pre-execution specification and post-run immutability; it does not claim third-party public preregistration.
+
+---
+
+## 6. License
+
+All datasets, provenance receipts, protocol extracts, aggregated outputs, and verification scripts in this repository are released under the **Creative Commons Attribution 4.0 International (CC BY 4.0)** license; see [`LICENSE`](LICENSE) for full terms. Third-party real-world underwater imagery (`FLSea-VI`) is governed by its original release at <https://www.kaggle.com/datasets/viseaonlab/flsea-vi> (Randall, Lifschitz, and Treibitz, 2026, *Journal of Field Robotics*, 43(8), 5260–5275, DOI `10.1002/rob.70291`).
+
